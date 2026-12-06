@@ -1,65 +1,61 @@
 import { Button } from "panelui-web/button";
+import Image from "next/image";
+import Hero from "@/assets/images/hero.jpg";
 
 export default function Home() {
   return (
-    <div
-      className={
-        "flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black"
-      }
-    >
-      <main
-        className={
-          "flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start"
-        }
-      >
+    <main className={"text-white"}>
+      <div className={"relative h-screen px-4"}>
+        <Image
+          src={Hero}
+          alt={"GrindGuide"}
+          className={"object-cover"}
+          fetchPriority={"high"}
+          priority
+          fill
+        />
         <div
           className={
-            "flex flex-col items-center gap-6 text-center sm:items-start sm:text-left"
+            "h-screen max-w-7xl absolute top-0 right-0 left-0 flex flex-col justify-between px-4 py-16 mx-auto"
           }
         >
-          <h1
-            className={
-              "text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50"
-            }
-          >
-            GrindGuide
-          </h1>
-          <p
-            className={
-              "max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400"
-            }
-          >
-            Check out the{" "}
-            <a
-              href={"/privacy"}
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+          <div className={"flex flex-col gap-4"}>
+            <h1
+              className={
+                "text-4xl sm:text-5xl font-bold leading-[1.1] max-w-[600]"
+              }
             >
-              Privacy Policy
-            </a>
-            . For support email{" "}
-            <a
-              href={"mailto:topher@bessaapps.com"}
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+              GrindGuide
+            </h1>
+            <p className={"text-xl max-w-[500] mb-8"}>
+              Finally a mobile guide that lists only the best coffee shops and
+              roasters in your area.
+            </p>
+          </div>
+          <div className={"flex flex-col gap-4"}>
+            <div
+              className={
+                "flex flex-col items-center gap-6 text-center sm:items-start sm:text-left"
+              }
             >
-              topher@bessaapps.com
-            </a>
-            .
-          </p>
+              <p className={"max-w-md text-lg leading-8"}>
+                Check out the{" "}
+                <a href={"/privacy"} className={"font-bold"}>
+                  Privacy Policy
+                </a>
+                . For support, email{" "}
+                <a href={"mailto:topher@bessaapps.com"} className={"font-bold"}>
+                  topher@bessaapps.com
+                </a>
+                .
+              </p>
+              <a href={"mailto:topher@bessaapps.com"}>
+                <Button variant={"secondary"}>Get Listed</Button>
+              </a>
+            </div>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          {/*<a*/}
-          {/*  className={*/}
-          {/*    "flex h-12 w-full items-center justify-center rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"*/}
-          {/*  }*/}
-          {/*  href={"mailto:topher@bessaapps.com"}*/}
-          {/*>*/}
-          {/*  Download*/}
-          {/*</a>*/}
-          <a href={"mailto:topher@bessaapps.com"}>
-            <Button>Get Listed</Button>
-          </a>
-        </div>
-      </main>
-    </div>
+      </div>
+    </main>
   );
 }
