@@ -31,6 +31,16 @@ export default function Home() {
               Finally a mobile guide that lists only the best coffee shops and
               roasters in your area.
             </p>
+            <a
+              href={
+                "https://play.google.com/store/apps/details?id=com.bessaapps.grindguide"
+              }
+              target={"_blank"}
+            >
+              <Button variant={"secondary"} size={"lg"}>
+                Android
+              </Button>
+            </a>
           </div>
           <div className={"flex flex-col gap-4"}>
             <div
