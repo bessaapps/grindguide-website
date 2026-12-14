@@ -7,7 +7,8 @@ import Script from "next/script";
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
 export const metadata: Metadata = {
-  title: "GrindGuide",
+  title: "GrindGuide Local Coffee Shops",
+  description: "Discover local artisan coffee shops and roasters near you.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
