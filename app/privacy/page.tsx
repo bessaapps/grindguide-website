@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 export default function PrivacyPage() {
   return (
     <div
@@ -12,107 +10,556 @@ export default function PrivacyPage() {
           "flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start"
         }
       >
-        <div
-          className={
-            "flex flex-col items-center gap-6 text-center sm:items-start sm:text-left"
-          }
-        >
-          <h1
-            className={
-              "max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50"
-            }
-          >
-            Privacy Policy
-          </h1>
-          <p className={"text-neutral-500"}>
-            Effective Date: November 20, 2026
+        <div className={"policy"}>
+          <h1 className={"text-3xl"}>Privacy Policy</h1>
+          <p className={"text-neutral-500"}>Last updated: December 15, 2026</p>
+          <h2>1. Privacy at a glance</h2>
+          <p>
+            This summary highlights our main privacy practices. The sections
+            below explain them in more detail.
+          </p>
+          <ul>
+            <li>
+              <strong>Information we collect:</strong> only what we need for the
+              features you choose to use and to answer your requests.
+            </li>
+            <li>
+              <strong>How we use it:</strong> to operate our service, respond to
+              your requests and protect our services and your information.
+            </li>
+            <li>
+              <strong>Analytics:</strong> we measure how people use our service,
+              to improve it.
+            </li>
+            <li>
+              <strong>Advertising:</strong> we do not show ads or use
+              advertising trackers.
+            </li>
+            <li>
+              <strong>Payments:</strong> handled by our payment processor.
+            </li>
+            <li>
+              <strong>Selling your information:</strong> we do not sell your
+              personal information.
+            </li>
+            <li>
+              <strong>Your rights:</strong> you can ask to see, correct or
+              delete your personal information.
+            </li>
+          </ul>
+          <h2>2. Who we are</h2>
+          <p>
+            This Privacy Policy explains how GrindGuide (“we”, “us”, “our”)
+            collects, uses, shares and protects your personal information when
+            you use our app and service.
           </p>
           <p>
-            GrindGuide respects your privacy. This Privacy Policy explains what
-            information the GrindGuide mobile application collects, how it is
-            used, and your choices regarding that information.
-          </p>
-          <h2 className={"font-medium text-zinc-950 dark:text-zinc-50"}>
-            Information We Collect
-          </h2>
-          <p>
-            When you use GrindGuide, we request access to your device’s precise
-            or approximate location (via GPS, Wi-Fi, or cellular network) to
-            show coffee shops near you on the map and calculate distances. We
-            may collect non-personal technical information, such as your device
-            model, operating system version, app version, and crash logs, to
-            diagnose bugs and keep the app running reliably. GrindGuide does not
-            require you to create an account or provide your name, email
-            address, or phone number to search for nearby coffee shops.
-          </p>
-          <h2 className={"font-medium text-zinc-950 dark:text-zinc-50"}>
-            How We Use Your Information
-          </h2>
-          <p>
-            We use the information described above strictly to, display nearby
-            coffee shops relative to your current location, provide map views,
-            distances, and basic shop details, and monitor app stability, fix
-            crashes, and improve performance.
+            GrindGuide is operated by Bessa Community Apps LLC, based in the
+            United States.
           </p>
           <p>
-            We do not sell your location data, track your movements in the
-            background when the app is closed, or share your location with data
-            brokers or third-party advertisers.
+            Under EU and UK data protection law, Bessa Community Apps LLC is the
+            controller of your personal data: the one who decides how and why it
+            is used.
           </p>
-          <h2 className={"font-medium text-zinc-950 dark:text-zinc-50"}>
-            Third-Party Services
-          </h2>
           <p>
-            We use BugSnag to collect anonymous crash reports and basic usage
-            analytics.
+            “Personal information” means information that identifies you or can
+            reasonably be linked to you, such as your name, contact details or
+            device identifiers. Some laws call it “personal data”.
           </p>
-          <h2 className={"font-medium text-zinc-950 dark:text-zinc-50"}>
-            Data Retention and Security
-          </h2>
+          <p>This policy is effective as of December 15, 2026.</p>
+          <h2>3. Information we collect</h2>
           <p>
-            All communication between GrindGuide and our mapping or data
-            providers is encrypted using industry-standard HTTPS/TLS protocols.
-            Because we do not maintain user accounts or store personal location
-            histories, we retain minimal technical diagnostic data only for as
-            long as necessary to resolve bugs and maintain app security.
+            We collect information you give us directly, and some technical
+            information when you use our service.
           </p>
-          <h2 className={"font-medium text-zinc-950 dark:text-zinc-50"}>
-            Your Choices and Controls
-          </h2>
           <p>
-            You control whether GrindGuide can access your location. You can
-            enable, disable, or limit location permissions (such as switching
-            between &quot;Precise&quot; and &quot;Approximate&quot; location) at
-            any time in your iOS or Android device settings. If you disable
-            location access, GrindGuide will not be able to center the map on
-            your position automatically, though you may still manually browse
-            the map.
+            Apart from what the features below need, we do not ask you for
+            personal information that identifies you.
           </p>
-          <h2 className={"font-medium text-zinc-950 dark:text-zinc-50"}>
-            Children’s Privacy
-          </h2>
           <p>
-            GrindGuide is not directed to children under the age of 13, and we
-            do not knowingly collect personal information from children.
+            <strong>Orders and payments</strong>
           </p>
-          <h2 className={"font-medium text-zinc-950 dark:text-zinc-50"}>
-            Changes to This Privacy Policy
-          </h2>
+          <p>You can pay us online with a subscription.</p>
           <p>
-            We may update this Privacy Policy from time to time as we add new
-            features or as legal requirements change. Any updates will be posted
-            here with a revised effective date.
+            When you pay, we record the items purchased, the amount, the date
+            and the payment status. We use these records to manage your
+            purchase, prevent fraud and handle refunds and disputes.
           </p>
-          <h2 className={"font-medium text-zinc-950 dark:text-zinc-50"}>
-            Contact Us
-          </h2>
           <p>
-            If you have questions about this Privacy Policy or how GrindGuide
-            handles data, contact us at{" "}
-            <Link href={"mailto:topher@bessaapps.com"}>
-              topher@bessaapps.com
-            </Link>
-            .
+            Our payment processor handles your payment. We receive confirmation
+            of it and limited card details, such as the card type, but we never
+            receive or store your full card number.
+          </p>
+          <p>
+            Our payment processor handles your payment details under its own
+            privacy policy and the card industry’s security rules (PCI DSS).
+          </p>
+          <p>
+            For subscriptions, we use your payment details to charge you each
+            billing period until you cancel, and to keep your billing history.
+          </p>
+          <p>
+            <strong>Messages</strong>
+          </p>
+          <p>
+            When you contact us, we receive what you write and the contact
+            details we need to reply. Please only share personal information
+            about other people if you are allowed to.
+          </p>
+          <p>
+            <strong>Automatically collected information</strong>
+          </p>
+          <p>
+            When you use our app, it may send us basic technical information,
+            such as your device model, operating system and app version. We use
+            it to make the app work on your device and to resolve technical
+            issues.
+          </p>
+          <p>
+            <strong>Device permissions</strong>
+          </p>
+          <p>
+            Our service asks your permission before it uses these features of
+            your device: location.
+          </p>
+          <ul>
+            <li>
+              <strong>Location:</strong> used only while you use features that
+              depend on where you are.
+            </li>
+          </ul>
+          <p>
+            You can allow, refuse or withdraw each permission in your device
+            settings. Refusing one only affects the feature that needs it.
+          </p>
+          <p>
+            <strong>Providing personal information</strong>
+          </p>
+          <p>
+            Providing information is your choice. However, without the
+            information a request needs, we cannot provide it:
+          </p>
+          <ul>
+            <li>we need your payment details to complete a payment;</li>
+            <li>
+              we need enough information to understand your message before we
+              can respond to it.
+            </li>
+          </ul>
+          <h2>4. How we use your information</h2>
+          <p>
+            We use personal information for the purposes described in this
+            policy, mainly:
+          </p>
+          <ul>
+            <li>providing, maintaining and supporting our service;</li>
+            <li>taking payments and preventing fraud;</li>
+            <li>billing your subscription each period until you cancel it;</li>
+            <li>
+              sending you messages you need about your account or purchases,
+              such as confirmations, receipts and important notices;
+            </li>
+            <li>responding to your messages, questions and requests;</li>
+            <li>understanding how people use our service, to improve it;</li>
+            <li>
+              protecting our service and its users from fraud, abuse,
+              unauthorized access and other security risks;
+            </li>
+            <li>
+              meeting our legal obligations, and establishing, exercising or
+              defending legal claims.
+            </li>
+          </ul>
+          <p>
+            Before we use your information for a new purpose, we will update
+            this policy and, where the law requires it, ask for your consent.
+          </p>
+          <p>
+            <strong>Legal bases (EU and UK)</strong>
+          </p>
+          <p>
+            Under the GDPR and UK GDPR, we need a legal basis to use your
+            personal data. We rely on these:
+          </p>
+          <ul>
+            <li>
+              <strong>Contract:</strong> to provide the service you signed up
+              for.
+            </li>
+            <li>
+              <strong>Consent:</strong> to use non-essential cookies and similar
+              tracking technologies.
+            </li>
+            <li>
+              <strong>Legitimate interests:</strong> to respond to messages,
+              operate and improve our service and keep it secure, where those
+              interests are not outweighed by your rights.
+            </li>
+            <li>
+              <strong>Legal obligation:</strong> to keep tax and accounting
+              records, respond to lawful requests from authorities and meet
+              other legal requirements.
+            </li>
+          </ul>
+          <p>
+            You can ask us which legal basis applies to a particular use of your
+            data.
+          </p>
+          <h2>5. Cookies and tracking technologies</h2>
+          <p>
+            Cookies and similar technologies store small pieces of information
+            on your device, so our app can remember things between uses.
+          </p>
+          <p>
+            We use sessions to remember information for the length of your
+            visit.
+          </p>
+          <p>
+            Essential cookies and similar technologies handle things like
+            security and remembering your choices. They cannot be disabled in
+            our service.
+          </p>
+          <p>
+            <strong>Analytics</strong>
+          </p>
+          <p>
+            We use analytics tools to understand how people use our service: the
+            pages or screens visited, how long visits last, how people found us,
+            and their approximate location, worked out from the IP address. We
+            use this to see overall usage and trends, not to identify you.
+          </p>
+          <p>
+            <strong>Your choices</strong>
+          </p>
+          <p>
+            For users in the EU and UK, we ask for your consent before we use
+            non-essential cookies and similar technologies.
+          </p>
+          <p>
+            Refusing non-essential cookies does not stop you using the rest of
+            our service.
+          </p>
+          <p>
+            Our Cookie Policy, if we have one, gives more detail about the
+            cookies we use and how to manage them.
+          </p>
+          <h2>6. How we share your information</h2>
+          <p>We do not sell your personal information.</p>
+          <p>
+            We share personal information with service providers that help us
+            operate our service, and only the information they need to perform
+            their services:
+          </p>
+          <ul>
+            <li>
+              <strong>Hosting and IT providers</strong>, to run our technical
+              infrastructure.
+            </li>
+            <li>
+              <strong>Apple and Google</strong>, when you download our app or
+              make in-app purchases. They handle this information under their
+              own privacy policies.
+            </li>
+            <li>
+              <strong>Our payment processor</strong>, to handle payments.
+            </li>
+            <li>
+              <strong>Analytics providers</strong>, to measure how our service
+              is used.
+            </li>
+            <li>
+              <strong>Professional advisers</strong>, such as accountants and
+              lawyers, when we need their help.
+            </li>
+          </ul>
+          <p>
+            Service providers that handle personal information for us must
+            protect it and use it only to provide their services to us.
+          </p>
+          <p>
+            We disclose personal information to authorities when the law
+            requires it, and when needed to protect our rights. If our business
+            is sold or merged, personal information may pass to the new owner,
+            who must keep protecting it as this policy describes.
+          </p>
+          <p>
+            Our service may link to websites and services run by others. Their
+            own privacy policies apply there, so please read them before you
+            share information. The choices you make with us do not carry over to
+            them.
+          </p>
+          <h2>7. International data transfers</h2>
+          <p>
+            When our service providers process personal data outside the EU or
+            UK, we rely on safeguards the law recognizes, such as adequacy
+            decisions or the Standard Contractual Clauses.
+          </p>
+          <p>
+            You can contact us to ask whether your information is transferred
+            abroad and which safeguards apply.
+          </p>
+          <h2>8. Data retention</h2>
+          <p>
+            We keep personal information only as long as we need it for the
+            purposes in this policy or as the law requires. After that, we
+            delete it or make it anonymous.
+          </p>
+          <ul>
+            <li>
+              <strong>Billing and invoice records:</strong> as long as tax and
+              accounting laws require.
+            </li>
+            <li>
+              <strong>Analytics information:</strong> for the period set in our
+              analytics tools.
+            </li>
+            <li>
+              <strong>Messages:</strong> as long as needed to deal with your
+              request and any follow-up.
+            </li>
+          </ul>
+          <p>
+            We keep information longer when we need it to resolve a dispute,
+            enforce our agreements or meet a legal obligation.
+          </p>
+          <h2>9. Data security</h2>
+          <p>
+            We use reasonable technical and organizational measures to protect
+            your personal information from unauthorized access, loss, change,
+            disclosure and misuse. These include keeping our systems up to date
+            and limiting access to the people who need it for their work.
+          </p>
+          <p>
+            No way of sending or storing information is completely secure, so we
+            cannot guarantee absolute security.
+          </p>
+          <p>
+            If a data breach affects your personal information, we will tell you
+            and the authorities when the law requires it. If you think your
+            information has been misused, please contact us.
+          </p>
+          <h2>10. Your privacy rights and choices</h2>
+          <p>
+            You can ask us for a copy of your personal information, ask us to
+            correct it if it is wrong or incomplete, or ask us to delete
+            information we no longer need.
+          </p>
+          <p>
+            To make a request, contact us using the details in “Contact us”.
+            Tell us what you would like and give us enough information to find
+            your records. We may ask you to confirm your identity first, so we
+            never give your information to someone else.
+          </p>
+          <p>
+            Making a request is free, and we will never treat you differently
+            for using your rights. Some rights have legal limits: for example,
+            we may have to keep some information by law. If that stops us doing
+            what you ask, we will explain why.
+          </p>
+          <p>
+            We respond to requests within the applicable statutory deadlines.
+            “Regional privacy rights” below explains the extra rights and
+            deadlines that apply where you live.
+          </p>
+          <p>
+            <strong>Withdrawing consent</strong>
+          </p>
+          <p>
+            Where we rely on your consent, you can withdraw it at any time. This
+            does not affect processing carried out before you withdraw it.
+          </p>
+          <p>
+            If you are dissatisfied with how we handle your information or a
+            request, please contact us. You can also complain to the data
+            protection authority where you live.
+          </p>
+          <h2>11. Regional privacy rights</h2>
+          <p>
+            <strong>European Union and United Kingdom</strong>
+          </p>
+          <p>
+            The GDPR and UK GDPR give you these rights over your personal data:
+          </p>
+          <ul>
+            <li>
+              <strong>Access:</strong> confirm whether we process your data, and
+              get a copy of it with information about how we use it.
+            </li>
+            <li>
+              <strong>Rectification:</strong> have inaccurate or incomplete data
+              corrected.
+            </li>
+            <li>
+              <strong>Erasure:</strong> have your data deleted when the legal
+              conditions are met.
+            </li>
+            <li>
+              <strong>Restriction:</strong> ask us to limit how we use your
+              data, for example while we check its accuracy or look into a
+              complaint.
+            </li>
+            <li>
+              <strong>Portability:</strong> receive the data you gave us in a
+              common, machine-readable format, or have it sent to another
+              organization.
+            </li>
+            <li>
+              <strong>Objection:</strong> object to our use of your data based
+              on legitimate interests, and to direct marketing at any time.
+            </li>
+            <li>
+              <strong>Withdrawing consent:</strong> where we rely on consent,
+              withdraw it at any time.
+            </li>
+          </ul>
+          <p>
+            We respond to GDPR requests without undue delay and within one
+            month. For complex or numerous requests, the law allows two more
+            months; if we need them, we will tell you why within the first
+            month.
+          </p>
+          <p>
+            We do not make decisions about you with legal or similarly
+            significant effects based solely on automated processing.
+          </p>
+          <p>
+            You can complain to your local data protection authority, or in the
+            UK to the Information Commissioner’s Office (ICO).
+          </p>
+          <p>
+            <strong>California</strong>
+          </p>
+          <p>
+            The California Consumer Privacy Act (CCPA), as amended by the CPRA,
+            gives California residents extra rights over their personal
+            information. We collect these categories of personal information:
+          </p>
+          <ul>
+            <li>
+              <strong>Identifiers</strong>, such as your name, email address, IP
+              address or account details.
+            </li>
+            <li>
+              <strong>Customer records</strong>, such as billing and payment
+              details.
+            </li>
+            <li>
+              <strong>Commercial information</strong>, such as your purchases
+              and when you made them.
+            </li>
+            <li>
+              <strong>Internet or network activity</strong>, such as the pages
+              you visit and how you use our service.
+            </li>
+            <li>
+              <strong>Location</strong>, approximate from your IP address, or
+              precise if you allow it in our app.
+            </li>
+          </ul>
+          <p>
+            We collect this information from you, your device and the providers
+            named in this policy. Why we collect it, who receives it and how
+            long we keep it are explained in the sections above.
+          </p>
+          <p>You have the right to:</p>
+          <ul>
+            <li>
+              know what personal information we collect, where it comes from,
+              why we collect it and who we disclose it to;
+            </li>
+            <li>delete your personal information;</li>
+            <li>correct inaccurate personal information;</li>
+            <li>
+              opt out of the sale or sharing of your personal information;
+            </li>
+            <li>limit certain uses of sensitive personal information;</li>
+            <li>not be treated differently for using these rights.</li>
+          </ul>
+          <p>We do not sell or share personal information.</p>
+          <p>
+            You can ask someone you authorize (an “authorized agent”) to make a
+            request for you. We verify your identity, and the agent’s authority,
+            before acting. We respond to requests to know, correct or delete
+            within 45 days, which the law lets us extend.
+          </p>
+          <p>
+            Under the California Online Privacy Protection Act (CalOPPA), this
+            policy explains what personal information we collect, who we share
+            it with and how you can review or correct it. We post any changes on
+            this page.
+          </p>
+          <p>Our service does not respond to Do Not Track browser signals.</p>
+          <p>
+            <strong>Other US states</strong>
+          </p>
+          <p>
+            Several US states, including Virginia, Colorado, Connecticut, Texas
+            and Oregon, have their own privacy laws. Depending on where you
+            live, you may have the right to:
+          </p>
+          <ul>
+            <li>
+              confirm whether we process your personal information, and access
+              it;
+            </li>
+            <li>correct inaccurate personal information;</li>
+            <li>delete your personal information;</li>
+            <li>get a portable copy of your personal information;</li>
+            <li>
+              opt out of targeted advertising, the sale of your personal
+              information and certain profiling.
+            </li>
+          </ul>
+          <p>
+            If we turn down your request, you can appeal by replying to our
+            decision. If you remain dissatisfied, you can contact your state’s
+            attorney general.
+          </p>
+          <h2>12. Children’s privacy</h2>
+          <p>
+            Our service is not meant for children under 13, or under the age of
+            digital consent in their European country (between 13 and 16), and
+            we do not knowingly collect their personal information.
+          </p>
+          <p>
+            If you are a parent or guardian and believe your child has given us
+            personal information, please contact us and we will delete it.
+          </p>
+          <h2>13. Changes to this policy</h2>
+          <p>
+            We update this policy when our service, the tools we use, our
+            practices or the law change.
+          </p>
+          <p>
+            When we do, we update the date at the top and highlight significant
+            changes on this page.
+          </p>
+          <p>
+            Where the law requires it, we give you extra notice or ask for your
+            consent before a change applies to you.
+          </p>
+          <h2>14. Contact us</h2>
+          <p>
+            If you have questions about this policy or how we handle your
+            personal information, or want to use your privacy rights, you can
+            contact GrindGuide:
+          </p>
+          <ul>
+            <li>
+              By email: <strong>topher@bessaapps.com</strong>
+            </li>
+            <li>
+              Our address:{" "}
+              <strong>
+                Bessa Community Apps LLC, 271 W Short St, Lexington, KY
+                40507-1272, United States
+              </strong>
+            </li>
+          </ul>
+          <p>
+            Please do not send us passwords, full card numbers or other
+            confidential information you do not need to share.
           </p>
         </div>
       </main>

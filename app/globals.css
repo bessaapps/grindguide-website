@@ -126,3 +126,19 @@
     @apply font-sans;
   }
 }
+
+.policy h1 {
+  @apply text-3xl font-bold mb-2;
+}
+.policy h2 {
+  @apply text-2xl font-semibold mb-4;
+}
+.policy p {
+  @apply mb-4;
+}
+.policy ul, li {
+  @apply mb-2;
+}
+.policy strong {
+  @apply font-semibold;
+}
