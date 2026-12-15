@@ -6,10 +6,7 @@ export default function Home() {
   return (
     <main>
       <div className={"min-h-screen grid grid-cols-1 grid-rows-4"}>
-        <div className={"flex justify-end gap-4 m-4 sm:m-8"}>
-          <Link href={"mailto:topher@bessaapps.com"}>
-            <Button size={"sm"}>Get Listed</Button>
-          </Link>
+        <div className={"flex justify-end gap-2 sm:gap-4 m-4 sm:m-8"}>
           <Link href={"/privacy"}>
             <Button variant={"secondary"} size={"sm"}>
               Privacy
@@ -24,6 +21,9 @@ export default function Home() {
             <Button variant={"secondary"} size={"sm"}>
               Support
             </Button>
+          </Link>
+          <Link href={"mailto:topher@bessaapps.com"}>
+            <Button size={"sm"}>Get Listed</Button>
           </Link>
         </div>
         <div
