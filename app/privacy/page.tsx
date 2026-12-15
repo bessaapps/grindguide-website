@@ -12,7 +12,7 @@ export default function PrivacyPage() {
       >
         <div className={"policy"}>
           <h1 className={"text-3xl"}>Privacy Policy</h1>
-          <p className={"text-neutral-500"}>Last updated: December 15, 2026</p>
+          <p className={"text-neutral-500"}>December 14, 2026</p>
           <h2>1. Privacy at a glance</h2>
           <p>
             This summary highlights our main privacy practices. The sections

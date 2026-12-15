@@ -5,21 +5,30 @@ import DownloadButtons from "@/components/DownloadButtons";
 export default function Home() {
   return (
     <main>
-      <div className={"min-h-screen grid grid-cols-1 grid-rows-3"}>
+      <div className={"min-h-screen grid grid-cols-1 grid-rows-4"}>
         <div className={"flex justify-end gap-4 m-4 sm:m-8"}>
           <Link href={"mailto:topher@bessaapps.com"}>
-            <Button>Get Listed</Button>
+            <Button size={"sm"}>Get Listed</Button>
           </Link>
           <Link href={"/privacy"}>
-            <Button variant={"secondary"}>Privacy</Button>
+            <Button variant={"secondary"} size={"sm"}>
+              Privacy
+            </Button>
+          </Link>
+          <Link href={"/eula"}>
+            <Button variant={"secondary"} size={"sm"}>
+              Terms
+            </Button>
           </Link>
           <Link href={"mailto:topher@bessaapps.com"}>
-            <Button variant={"secondary"}>Support</Button>
+            <Button variant={"secondary"} size={"sm"}>
+              Support
+            </Button>
           </Link>
         </div>
         <div
           className={
-            "bg-[#f0debb] flex flex-col justify-end row-span-2 rounded-2xl m-4 sm:m-8 p-4 sm:p-8"
+            "bg-[#f0debb] flex flex-col justify-end row-span-3 rounded-2xl m-4 sm:m-8 p-4 sm:p-8"
           }
           style={
             {

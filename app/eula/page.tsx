@@ -17,9 +17,7 @@ export default function EULAPage() {
         >
           <div className={"policy"}>
             <h1>End User License Agreement</h1>
-            <p className={"text-neutral-500"}>
-              Effective Date: November 20, 2026
-            </p>
+            <p className={"text-neutral-500"}>December 14, 2026</p>
             <h2>1. About this agreement</h2>
             <p>
               This End User License Agreement governs your access to and use of
